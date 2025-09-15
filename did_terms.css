@@ -1,0 +1,112 @@
+* {   /* Reset the margin and padding for all the elements */
+   margin: 0px;
+   padding: 0px;
+}
+body {
+  background: white;
+  color: black;
+  padding: 25px;
+  font-family: sans-serif;
+} 
+ul {
+  list-style-type: none; 
+  background-color: #B2AC88;
+  overflow: hidden;
+  padding: 1em;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: right;
+}
+nav {
+  padding: 10px;
+  
+}
+nav:hover {
+  
+}
+li {
+  display: inline;
+}
+
+a {
+color: white;
+font-size: 1.5em;
+padding: 15px;
+text-decoration: none;
+background-image: linear-gradient(white, #B5C293);
+background-size: 0% 0.1em;
+background-position-y: 100%;
+background-position-x: 0%;
+background-repeat: no-repeat;
+transition: background-size 0.4s ease-in-out;
+}
+a:hover,
+a:focus,
+a:active {
+background-size: 100% 0.1em;
+}
+
+.name {
+  text-align: center;
+  background-color: #B2AC88;
+  padding: 1.5em;
+  font-size: 3em;
+  
+  
+}
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+head {
+  background-color: white;
+}
+
+h2 {
+  text-align: center;
+  padding: 1em;
+  font-size: 2em;
+  color: black;
+}
+div {
+  width: 300px;
+  background-color: #9EAA8A;
+  padding: 50px;
+  margin: 20px;
+  border-radius: 10px;
+  color: white;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+nav ul li::after {
+  content: '';
+  height: 3px;
+  width: 0;
+  background: #584a78;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  transition: 0.5s;
+} 
+
+span {
+  font-weight: bold;
+  color: black;
+}
+
+.roles {
+  width: 300px;
+  background-color: #8AAA96;
+  padding: 50px;
+  margin: 20px;
+  border-radius: 10px;
+  color: white;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
